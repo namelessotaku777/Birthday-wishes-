@@ -20,3 +20,4 @@ npx vercel
 - Check the site on your phone after deploying and share the Vercel URL.
 
 No dependencies or build step required.
+Birthday surprise deployment trigger 🎂
