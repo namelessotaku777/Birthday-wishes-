@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#ffe7f0">
 <title>Happy Birthday, Chikku! 💗</title>
 <meta name="description" content="A little birthday universe made with love for Aishani, aka Chikku.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
 :root{--pink:#ff7eaa;--rose:#f45f94;--ink:#56394a;--muted:#896c7b;--cream:#fff9f7;--lav:#eee7ff;--peach:#ffe5d7}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff4f7,#fffaf0 48%,#f8f0ff);overflow-x:hidden}
-button{font:inherit;cursor:pointer;border:0}.shell{max-width:1080px;margin:auto;padding:0 22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{padding-bottom:env(safe-area-inset-bottom);margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;background:linear-gradient(135deg,#fff4f7,#fffaf0 48%,#f8f0ff);overflow-x:hidden;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+button{font:inherit;cursor:pointer;border:0}.shell{max-width:1080px;margin:auto;padding:env(safe-area-inset-top) 22px env(safe-area-inset-bottom)}
 nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}.brand{font-weight:800;letter-spacing:.02em;color:#d95788}.brand span{color:#f4a6bd}
 .pill{background:#ffffffb8;border:1px solid #f7d8e4;padding:10px 15px;border-radius:999px;color:#9b5874;font-size:.85rem}
 .hero{min-height:690px;display:grid;place-items:center;text-align:center;position:relative;padding:55px 0 90px}
@@ -28,13 +28,13 @@ section{padding:75px 0}.section-head{text-align:center;margin-bottom:32px}.kicke
 .card{background:#ffffffc9;border:1px solid #f5dce5;border-radius:26px;box-shadow:0 18px 50px #ad789015}
 .note{padding:30px;max-width:780px;margin:auto;text-align:center;line-height:1.9;color:#79576a;font-size:1.02rem}.note strong{color:#d65e8b}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.fun{padding:23px;min-height:180px;transition:.2s}.fun:hover{transform:translateY(-5px)}.fun .emoji{font-size:32px}.fun h3{font-size:1.3rem;margin:12px 0 7px}.fun p{color:var(--muted);line-height:1.65;margin:0;font-size:.94rem}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo{aspect-ratio:4/5;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(145deg,#ffd9e6,#e9ddff);display:grid;place-items:center;border:1px solid #f5dce5}.photo:nth-child(2){background:linear-gradient(145deg,#ffe6d5,#ffd4e4)}.photo:nth-child(3){background:linear-gradient(145deg,#e8e0ff,#d8efff)}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo .placeholder{text-align:center;padding:18px;color:#98647c}.placeholder b{display:block;font-size:2.7rem;margin-bottom:9px}.upload{display:inline-block;margin-top:18px;background:#fff;border:1px solid #f2d3df;color:#a85d7c;padding:11px 16px;border-radius:999px;font-size:.88rem;font-weight:700}.upload input{display:none}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.photo{aspect-ratio:4/5;border-radius:22px;overflow:hidden;position:relative;background:linear-gradient(145deg,#ffd9e6,#e9ddff);display:grid;place-items:center;border:1px solid #f5dce5}.photo:nth-child(2){background:linear-gradient(145deg,#ffe6d5,#ffd4e4)}.photo:nth-child(3){background:linear-gradient(145deg,#e8e0ff,#d8efff)}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo-caption{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:28px 12px 13px;color:white;font-weight:800;text-align:center;background:linear-gradient(transparent,rgba(45,20,35,.68));font-size:.9rem}.photo .placeholder{text-align:center;padding:18px;color:#98647c}.placeholder b{display:block;font-size:2.7rem;margin-bottom:9px}.upload{display:inline-block;margin-top:18px;background:#fff;border:1px solid #f2d3df;color:#a85d7c;padding:11px 16px;border-radius:999px;font-size:.88rem;font-weight:700}.upload input{display:none}
 .gift-wrap{text-align:center;padding:42px 22px}.giftbox{font-size:112px;display:inline-block;filter:drop-shadow(0 15px 12px #e58bab44);transition:.3s;cursor:pointer}.giftbox:hover{transform:rotate(-7deg) scale(1.06)}.gift-hint{color:var(--muted)}.reveal{display:none;max-width:620px;margin:22px auto 0;padding:26px;border-radius:22px;background:#fff5fa;border:1px dashed #f1a5c1;line-height:1.8}.reveal.show{display:block;animation:pop .5s ease}@keyframes pop{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
 .music{display:flex;align-items:center;justify-content:center;gap:15px;flex-wrap:wrap;padding:23px}.music button{background:#fff0f6;color:#bb5c83;padding:12px 17px;border-radius:99px;font-weight:700;border:1px solid #f5d3e0}.music small{color:var(--muted)}
 footer{text-align:center;padding:45px 0 60px;color:#9b7b8c}.footer-heart{color:#e9789f}
 .modal{position:fixed;inset:0;background:#4b293d99;display:none;place-items:center;padding:20px;z-index:10}.modal.show{display:grid}.modal-inner{background:#fff9fb;border-radius:28px;padding:32px;max-width:440px;text-align:center;box-shadow:0 25px 80px #44223855}.modal-inner h2{font-size:2.2rem}.close{background:#fce4ed;color:#99536f;padding:10px 18px;border-radius:99px;margin-top:15px}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:20;overflow:hidden}.piece{position:absolute;top:-20px;width:9px;height:14px;opacity:.9;animation:fall linear forwards;border-radius:2px}@keyframes fall{to{transform:translateY(110vh) rotate(760deg);opacity:.2}}
-@media(max-width:700px){.hero{min-height:620px;padding-top:35px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.photo:last-child{grid-column:span 2;aspect-ratio:16/9}.note{padding:23px}.float{opacity:.45}section{padding:58px 0}}
+@media(min-width:701px) and (max-width:1050px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.shell{width:min(100% - 36px,980px)}}\n@media(max-width:700px){.hero{min-height:620px;padding-top:35px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.photo:last-child{grid-column:span 2;aspect-ratio:16/9}.note{padding:23px}.float{opacity:.45}section{padding:58px 0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -71,9 +71,9 @@ footer{text-align:center;padding:45px 0 60px;color:#9b7b8c}.footer-heart{color:#
 <section id="memories">
 <div class="section-head"><div class="kicker">Little moments, big smiles</div><h2>Your mini photo corner 📸</h2><p class="sub">Add your favourite pictures here. They stay in this browser session and aren't uploaded anywhere.</p></div>
 <div class="gallery">
-<label class="photo"><span class="placeholder"><b>🌸</b><strong>Memory one</strong><br><small>Tap to add a photo</small></span><input type="file" accept="image/*" hidden></label>
-<label class="photo"><span class="placeholder"><b>🧁</b><strong>Memory two</strong><br><small>Tap to add a photo</small></span><input type="file" accept="image/*" hidden></label>
-<label class="photo"><span class="placeholder"><b>💞</b><strong>Memory three</strong><br><small>Tap to add a photo</small></span><input type="file" accept="image/*" hidden></label>
+<figure class="photo"><img src="photos/01-little-chikku.jpg" alt="Aishani as a little girl in a yellow traditional outfit"><figcaption class="photo-caption">Little Chikku 🌼</figcaption></figure>
+<figure class="photo"><img src="photos/02-animal-friend.jpg" alt="Aishani smiling while holding a baby goat"><figcaption class="photo-caption">Animal bestie 🐐</figcaption></figure>
+<figure class="photo"><img src="photos/03-dance-star.jpg" alt="Aishani in a bright classical dance costume"><figcaption class="photo-caption">Our dance star 💃</figcaption></figure>
 </div>
 </section>
 
@@ -96,10 +96,45 @@ document.getElementById('startBtn').addEventListener('click',()=>{document.getEl
 document.getElementById('closeModal').addEventListener('click',()=>document.getElementById('modal').classList.remove('show'));
 const gift=document.getElementById('giftBox'),reveal=document.getElementById('reveal');function openGift(){reveal.classList.add('show');gift.textContent='💝';confetti(130)}gift.addEventListener('click',openGift);gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
 document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',e=>{const file=e.target.files[0];if(!file)return;const label=input.parentElement;let img=label.querySelector('img');if(!img){img=document.createElement('img');label.appendChild(img)}img.src=URL.createObjectURL(file);label.querySelector('.placeholder').style.display='none'}));
-// A tiny original melody via Web Audio; no external music file or autoplay.
-let ctx=null,playing=false,loop=null;const notes=[523.25,659.25,783.99,659.25,587.33,698.46,783.99,1046.5];let noteIndex=0;
-function playNote(){if(!ctx||!playing)return;const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type='sine';osc.frequency.value=notes[noteIndex++%notes.length];gain.gain.setValueAtTime(.0001,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.075,ctx.currentTime+.04);gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+.42);osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.45)}
+// Original, brighter birthday melody with gentle chord accompaniment.
+// Starts only after the visitor presses Play; no external audio file needed.
+let ctx=null,playing=false,loop=null,beat=0;
+const melody=[523.25,587.33,659.25,783.99,659.25,587.33,523.25,392.00,
+              440.00,523.25,659.25,880.00,783.99,659.25,587.33,523.25];
+const chords=[[261.63,329.63,392.00],[293.66,369.99,440.00],[261.63,329.63,392.00],[196.00,246.94,293.66]];
+function tone(freq,when,duration,peak,wave='sine'){
+  const osc=ctx.createOscillator(),gain=ctx.createGain();
+  osc.type=wave;osc.frequency.setValueAtTime(freq,when);
+  gain.gain.setValueAtTime(.0001,when);
+  gain.gain.exponentialRampToValueAtTime(peak,when+.035);
+  gain.gain.exponentialRampToValueAtTime(.0001,when+duration);
+  osc.connect(gain);gain.connect(ctx.destination);
+  osc.start(when);osc.stop(when+duration+.03);
+}
+function playBeat(){
+  if(!ctx||!playing)return;
+  const now=ctx.currentTime, n=beat%melody.length;
+  tone(melody[n],now,.48,.16,'triangle');
+  if(beat%2===0){
+    const chord=chords[Math.floor(beat/2)%chords.length];
+    chord.forEach((freq,i)=>tone(freq,now,.82,i===0?.035:.022,'sine'));
+  }
+  if(n===7||n===15)tone(melody[n]*2,now+.04,.34,.035,'sine');
+  beat++;
+}
 const musicBtn=document.getElementById('musicBtn'),musicStatus=document.getElementById('musicStatus');
-musicBtn.addEventListener('click',async()=>{if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')await ctx.resume();playing=!playing;if(playing){playNote();loop=setInterval(playNote,480);musicBtn.textContent='Ⅱ Pause birthday tune';musicStatus.textContent='A little melody, just for the birthday star.'}else{clearInterval(loop);musicBtn.textContent='▶ Play birthday tune';musicStatus.textContent='Paused — press play whenever you like.'}});
+musicBtn.addEventListener('click',async()=>{
+  if(!ctx)ctx=new (window.AudioContext||window.webkitAudioContext)();
+  if(ctx.state==='suspended')await ctx.resume();
+  playing=!playing;
+  if(playing){
+    playBeat();loop=setInterval(playBeat,560);
+    musicBtn.textContent='Ⅱ Pause birthday tune';
+    musicStatus.textContent='A brighter little birthday melody, with soft harmony. 💗';
+  }else{
+    clearInterval(loop);musicBtn.textContent='▶ Play birthday tune';
+    musicStatus.textContent='Paused — press play whenever you like.';
+  }
+});
 </script>
 </body></html>
